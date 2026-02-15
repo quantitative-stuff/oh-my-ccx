@@ -1,0 +1,30 @@
+{
+  "name": "claude-codex",
+  "version": "1.0.0",
+  "description": "Standalone Claude Code plugin for OpenAI Codex CLI",
+  "type": "module",
+  "main": "bridge/codex-server.cjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "@types/node": "^22.0.0"
+  },
+  "files": [
+    "bridge/",
+    "agents/",
+    "skills/",
+    "CLAUDE.md",
+    ".mcp.json"
+  ],
+  "license": "MIT"
+}
